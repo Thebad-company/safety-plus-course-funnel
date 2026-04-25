@@ -1,29 +1,24 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { LayoutGrid, Ruler, FileCheck, GraduationCap } from 'lucide-react'
+import { ShieldCheck, FileCheck, GraduationCap } from 'lucide-react'
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card'
 
 const SolutionsSection = () => {
   const solutions = [
     { 
-      icon: FileCheck, 
-      title: "Safety Audits", 
-      desc: "Comprehensive 360° safety audits to identify and mitigate risks before accidents happen." 
+      icon: ShieldCheck, 
+      title: "PPE Supply", 
+      desc: "Reliable bulk supply of high-grade, certified safety equipment tailored to your industry's specific needs." 
     },
     { 
-      icon: Ruler, 
-      title: "Custom Protection", 
-      desc: "Bespoke safety guards and physical barriers engineered specifically for your machinery." 
+      icon: FileCheck, 
+      title: "Compliance & Certification", 
+      desc: "Ensure your workplace meets all safety standards with our audit support and compliance certification services." 
     },
     { 
       icon: GraduationCap, 
-      title: "Certify & Equip", 
-      desc: "Certified training modules included with every B2B order to ensure a 'Safety First' culture." 
-    },
-    { 
-      icon: LayoutGrid, 
-      title: "Dashboard Tracking", 
-      desc: "Real-time safety compliance monitoring via our integrated cloud dashboard." 
+      title: "NEBOSH Training", 
+      desc: "Globally recognized certification and employee safety training to build a robust safety culture." 
     }
   ]
 
@@ -31,12 +26,29 @@ const SolutionsSection = () => {
     <section className="py-24 bg-white" id="solutions">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-5xl font-black mb-6 tracking-tight text-slate-900">Integrated Safety Ecosystem</h2>
-          <p className="text-xl text-slate-600 font-medium">More than just equipment—we provide a complete safety infrastructure for your enterprise.</p>
+          <span className="text-orange font-bold text-xs uppercase tracking-[0.3em] mb-4 block">The SafetyPlus Method</span>
+          <h2 className="text-3xl md:text-5xl font-black mb-6 tracking-tight text-navy">Corporate Safety & Compliance Program</h2>
+          <p className="text-xl text-slate-600 font-medium">Positioning your business for long-term safety, efficiency, and full legal compliance.</p>
         </div>
         
-        <div className="grid md:grid-cols-2 gap-8">
-          {solutions.map((item, idx) => (
+        <div className="grid md:grid-cols-3 gap-8">
+          {[
+            { 
+              icon: ShieldCheck, 
+              title: "Bulk Safety Supply", 
+              desc: "Institutional-grade PPE procurement with volume-based pricing and managed inventory." 
+            },
+            { 
+              icon: FileCheck, 
+              title: "Compliance Auditing", 
+              desc: "Deep-dive safety audits to ensure your workplace meets strict UK legal and H&S standards." 
+            },
+            { 
+              icon: GraduationCap, 
+              title: "NEBOSH Training", 
+              desc: "Corporate team certification to build a world-class safety culture and reduce workplace incidents." 
+            }
+          ].map((item, idx) => (
             <motion.div 
               key={idx}
               initial={{ opacity: 0, x: idx % 2 === 0 ? -20 : 20 }}

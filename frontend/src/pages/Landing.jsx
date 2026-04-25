@@ -1,47 +1,38 @@
 import React from "react";
-import Navbar from "@/components/landing/Navbar";
+
 import HeroSection from "@/components/landing/HeroSection";
+import EventHighlightsSection from "@/components/landing/EventHighlightsSection";
 import PainPointsSection from "@/components/landing/PainPointsSection";
+import NEBOSHFocusSection from "@/components/landing/NEBOSHFocusSection";
 import SolutionsSection from "@/components/landing/SolutionsSection";
-import CertificationBundleSection from "@/components/landing/CertificationBundleSection";
-import WhyUsSection from "@/components/landing/WhyUsSection";
-import ExperienceSection from "@/components/landing/ExperienceSection";
-import ClientsSection from "@/components/landing/ClientsSection";
+import AssessmentSection from "@/components/landing/AssessmentSection";
 import IndustrySection from "@/components/landing/IndustrySection";
-import CalculatorSection from "@/components/landing/CalculatorSection";
-import WorkwearSection from "@/components/landing/WorkwearSection";
 import SocialProofSection from "@/components/landing/SocialProofSection";
+import CertificationBundleSection from "@/components/landing/CertificationBundleSection";
 import ProcessSection from "@/components/landing/ProcessSection";
-import FAQSection from "@/components/landing/FAQSection";
-import EventSection from "@/components/landing/EventSection";
+import UrgencySection from "@/components/landing/UrgencySection";
 import ContactFormSection from "@/components/landing/ContactFormSection";
 import Footer from "@/components/landing/Footer";
-import FloatingCTA from "@/components/landing/FloatingCTA";
-import ExitIntentPopup from "@/components/landing/ExitIntentPopup";
+
 
 export default function Landing() {
     return (
-        <div className="min-h-screen bg-background">
-            <Navbar />
-            <HeroSection />
+        <div className="min-h-screen bg-white font-poppins">
 
-            <ExperienceSection />
-            <ClientsSection />
+            <HeroSection />
+            <EventHighlightsSection />
             <PainPointsSection />
+            <NEBOSHFocusSection />
             <SolutionsSection />
-            <CertificationBundleSection />
-            <WhyUsSection />
+            <AssessmentSection />
             <IndustrySection />
-            <CalculatorSection />
-            <WorkwearSection />
             <SocialProofSection />
+            <CertificationBundleSection />
             <ProcessSection />
-            <FAQSection />
-            <EventSection />
+            <UrgencySection />
             <ContactFormSection />
             <Footer />
-            <FloatingCTA />
-            <ExitIntentPopup />
+
         </div>
     );
 }

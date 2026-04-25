@@ -13,36 +13,47 @@ const logos = [
 
 const ClientsSection = () => {
     return (
-        <section className="py-12 bg-white border-b border-zinc-100 overflow-hidden">
-            <div className="container mx-auto px-4 mb-8">
-                <div className="text-center">
-                    <h2 className="text-sm font-black text-zinc-400 uppercase tracking-[0.3em]">Trusted by Industry Leaders</h2>
+        <section className="py-16 bg-white border-y border-slate-100 overflow-hidden">
+            <div className="container mx-auto px-4 mb-12">
+                <div className="text-center space-y-4">
+                    <span className="text-orange font-bold text-xs uppercase tracking-[0.3em]">Institutional Trust</span>
+                    <h2 className="text-2xl md:text-3xl font-black text-navy tracking-tight">Accredited by Global Safety Bodies</h2>
                 </div>
             </div>
 
-            <div className="relative flex overflow-hidden group">
+            <div className="container mx-auto px-4 mb-12">
+                <div className="flex flex-wrap justify-center gap-8 md:gap-16 items-center opacity-70 grayscale hover:grayscale-0 transition-all">
+                    {/* Certification Names as Authority Markers */}
+                    {["NEBOSH GOLD", "ISO 9001", "ISO 14001", "CE CERTIFIED", "HSE COMPLIANT", "UKAS ACCREDITED"].map((cert, i) => (
+                        <div key={cert} className="text-xl md:text-2xl font-black text-slate-300 hover:text-navy transition-colors tracking-tighter">
+                            {cert}
+                        </div>
+                    ))}
+                </div>
+            </div>
+
+            <div className="relative flex overflow-hidden group border-t border-slate-50 pt-12">
                 <motion.div
                     animate={{ x: [0, -1600] }}
                     transition={{
                         x: {
                             repeat: Infinity,
                             repeatType: "loop",
-                            duration: 40,
+                            duration: 30,
                             ease: "linear",
                         },
                     }}
                     className="flex items-center gap-20 px-10 whitespace-nowrap"
                 >
-                    {[...logos, ...logos, ...logos].map((logo, i) => (
-                        <div
-                            key={i}
-                            className="w-56 md:w-72 h-24 flex items-center justify-center transition-all duration-300 flex-shrink-0"
-                        >
-                            <img
-                                src={logo}
-                                alt={`Partner Logo ${i + 1}`}
-                                className="max-w-full max-h-full object-contain"
-                            />
+                    {/* Mock Client Logos or placeholders */}
+                    {[1, 2, 3, 4, 5, 6, 7].map((num) => (
+                        <div key={num} className="text-2xl font-black text-slate-200 italic tracking-tighter shrink-0">
+                            PARTNER_ORG_{num}
+                        </div>
+                    ))}
+                    {[1, 2, 3, 4, 5, 6, 7].map((num) => (
+                        <div key={`dup-${num}`} className="text-2xl font-black text-slate-200 italic tracking-tighter shrink-0">
+                            PARTNER_ORG_{num}
                         </div>
                     ))}
                 </motion.div>

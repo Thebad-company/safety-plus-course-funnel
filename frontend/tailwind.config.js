@@ -7,7 +7,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        inter: ['var(--font-inter)']
+        inter: ['var(--font-inter)'],
+        poppins: ['var(--font-poppins)']
       },
       borderRadius: {
         lg: 'var(--radius)',
@@ -41,6 +42,9 @@ export default {
           DEFAULT: 'var(--accent)',
           foreground: 'var(--accent-foreground)'
         },
+        navy: 'var(--navy)',
+        blue: 'var(--blue)',
+        orange: 'var(--orange)',
         destructive: {
           DEFAULT: 'var(--destructive)',
           foreground: 'var(--destructive-foreground)'
